@@ -1,7 +1,6 @@
 # Four-Class Semantic Segmentation (person, car, chair, clock)
 
 
-
 Semantic segmentation of **person, car, chair and clock** (plus background) on a 700-image subset of
 ADE20K and COCO. The notebook covers data decoding, exploratory data analysis, a stratified split,
 nine controlled training experiments, two zero-shot pretrained baselines, a three-seed robustness
